@@ -1,0 +1,51 @@
+/* Background */
+.custom-navbar {
+  background: linear-gradient(to right, #070b12, #0b0f18);
+  padding: 18px 0;
+}
+
+/* Logo size */
+.logo-img {
+  height: 35px;
+}
+
+/* Menu styling */
+.menu-items .nav-link {
+  color: #bfbfbf;
+  margin: 0 16px;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+.menu-items .nav-link:hover {
+  color: white;
+}
+
+/* Contact Button (rounded black) */
+.btn-contact {
+  background: #0f0f0f;
+  color: white;
+  padding: 8px 22px;
+  border-radius: 20px;
+  border: 1px solid #333;
+  transition: 0.3s ease;
+}
+
+.btn-contact:hover {
+  background: #1a1a1a;
+}
+
+/* Blue Button */
+.btn-learning {
+  background: #4e6bff;
+  color: white;
+  padding: 8px 26px;
+  border-radius: 20px;
+  border: none;
+  transition: 0.3s ease;
+}
+
+.btn-learning:hover {
+  background: #3556ff;
+}
+

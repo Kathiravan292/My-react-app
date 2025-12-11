@@ -1,0 +1,10 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="120" rx="28" fill="url(#grad)"></rect>
+  <path d="M60 20L90 36V64C90 82 76 100 60 100C44 100 30 82 30 64V36L60 20Z" fill="white"></path>
+  <defs>
+    <radialGradient id="grad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(40 40) rotate(45) scale(120)">
+      <stop stop-color="#05C859"></stop>
+      <stop offset="1" stop-color="#009D4F"></stop>
+    </radialGradient>
+  </defs>
+</svg>
